@@ -63,11 +63,11 @@ recorded per field in `regulationRef.obligations` instead of being marked requir
 Battery carries the most required fields because Regulation (EU) 2023/1542 Art. 77 sets a
 real statutory date — 18 February 2027 — rather than awaiting a delegated act. The only
 other categories whose passport duty rests on an adopted instrument are `detergents` and
-`toys` (`dateBasis: "statutory"`); the remaining ten are `"indicative"` — either awaiting
-an ESPR delegated act, or citing an instrument that creates no passport duty at all
-(`paints-coatings`, `packaging`, `construction`). Those three passport categories are the only ones
-with required fields; construction's passport points are recorded as obligations
-conditional on the delegated act under Reg (EU) 2024/3110 Art. 75(1).
+`toys` (`dateBasis: "statutory"`), and those three are the only categories with required
+fields. The remaining ten are `"indicative"`. Most await an ESPR delegated act. `construction`
+awaits the delegated act under Reg (EU) 2024/3110 Art. 75(1), so its passport points are
+recorded as obligations conditional on that act. `paints-coatings` and `packaging` cite an
+instrument that creates no passport duty at all.
 
 It is not the case that every battery field is required: the template also carries fields that are
 `anticipated`: data the Commission's data-points guidance v2.0 says is not to be filled or
