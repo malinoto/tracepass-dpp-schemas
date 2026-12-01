@@ -440,6 +440,18 @@
       ],
       "why": "periodically recorded state of charge, Annex XIII 4(d)"
     },
+    "stateOfChargeHistogram": {
+      "dp": [
+        71
+      ],
+      "why": "periodically recorded state of charge as the Commission's histogram, Annex XIII 4(d)"
+    },
+    "numberOfDischargingCycles": {
+      "dp": [
+        68
+      ],
+      "why": "number of charging and discharging cycles as a plain count, Annex XIII 4(d)"
+    },
     "notInUseTemperatureRangeTest": {
       "dp": [
         34

@@ -7,7 +7,7 @@
   },
   "totals": {
     "categories": 13,
-    "fields": 1016,
+    "fields": 1018,
     "requiredFields": 67,
     "anticipatedFields": 176
   },
@@ -17,8 +17,8 @@
       "label": "Battery",
       "file": "templates/battery.json",
       "version": 7,
-      "modelVersion": "7.0.0",
-      "fieldCount": 142,
+      "modelVersion": "8.0.0",
+      "fieldCount": 144,
       "requiredFieldCount": 41,
       "anticipatedFieldCount": 15,
       "regulation": {

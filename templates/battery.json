@@ -27,7 +27,7 @@
     "el": "Μπαταρία"
   },
   "version": 7,
-  "modelVersion": "7.0.0",
+  "modelVersion": "8.0.0",
   "isLatest": true,
   "regulation": {
     "name": "EU Battery Regulation",
@@ -13661,7 +13661,7 @@
         "instrument": "32023R1542",
         "provision": "Annex XIII 4(d)",
         "kind": "legislation",
-        "description": "It covers data resulting from use, including the number of charging and discharging cycles. Per-battery data, accessible only to persons with a legitimate interest."
+        "description": "It covers data resulting from use, including the number of charging and discharging cycles; full equivalent cycles are a normalised form of that count (the plain count is numberOfDischargingCycles). Separately, Art. 14(1) with Annex VII Part B point 5 requires this value in the battery management system of stationary battery energy storage systems and LMT batteries. Per-battery data, accessible only to persons with a legitimate interest."
       },
       "aiHints": {
         "alternateNames": [
@@ -13669,6 +13669,125 @@
           "equivalent cycles",
           "FEC",
           "total cycles completed"
+        ],
+        "expectedFormat": "Integer number of cycles",
+        "extractionPriority": 7
+      }
+    },
+    {
+      "key": "numberOfDischargingCycles",
+      "label": {
+        "en": "Number of Charging and Discharging Cycles",
+        "bg": "Брой цикли на зареждане и разреждане",
+        "de": "Anzahl der Lade- und Entladezyklen",
+        "hr": "Broj ciklusa punjenja i pražnjenja",
+        "cs": "Počet cyklů nabíjení a vybíjení",
+        "da": "Antal opladnings- og afladningscyklusser",
+        "nl": "Aantal laad- en ontlaadcycli",
+        "et": "Laadimis- ja tühjenemistsüklite arv",
+        "fi": "Lataus- ja purkausjaksojen määrä",
+        "fr": "Nombre de cycles de charge et de décharge",
+        "hu": "Töltési és kisütési ciklusok száma",
+        "ga": "Líon na dtimthriall luchtaithe agus díluchtaithe",
+        "it": "Numero di cicli di carica e scarica",
+        "lv": "Uzlādes un izlādes ciklu skaits",
+        "lt": "Įkrovimo ir iškrovimo ciklų skaičius",
+        "mt": "Numru ta' ċikli ta' ċarġ u skarikar",
+        "pl": "Liczba cykli ładowania i rozładowania",
+        "pt": "Número de ciclos de carga e descarga",
+        "ro": "Numărul de cicluri de încărcare și descărcare",
+        "sk": "Počet cyklov nabíjania a vybíjania",
+        "sl": "Število ciklov polnjenja in praznjenja",
+        "es": "Número de ciclos de carga y descarga",
+        "sv": "Antal laddnings- och urladdningscykler",
+        "el": "Αριθμός κύκλων φόρτισης και εκφόρτισης"
+      },
+      "description": {
+        "en": "Number of charging and discharging cycles the battery has completed, as a plain count (not normalised to full equivalent cycles).",
+        "bg": "Брой цикли на зареждане и разреждане, извършени от батерията, като обикновен брой (не приведен към пълни еквивалентни цикли).",
+        "de": "Anzahl der Lade- und Entladezyklen, die die Batterie durchlaufen hat, als einfache Zählung (nicht auf volle Äquivalenzzyklen umgerechnet).",
+        "hr": "Broj ciklusa punjenja i pražnjenja koje je baterija obavila, kao jednostavan broj (bez preračunavanja u pune ekvivalentne cikluse).",
+        "cs": "Počet cyklů nabíjení a vybíjení, které baterie absolvovala, jako prostý počet (nepřepočtený na plné ekvivalentní cykly).",
+        "da": "Antal opladnings- og afladningscyklusser, som batteriet har gennemført, som et simpelt antal (ikke omregnet til fulde ækvivalente cyklusser).",
+        "nl": "Aantal laad- en ontlaadcycli dat de batterij heeft doorlopen, als eenvoudige telling (niet omgerekend naar volledige equivalente cycli).",
+        "et": "Aku läbitud laadimis- ja tühjenemistsüklite arv lihtsa loendina (täisekvivalenttsükliteks ümber arvutamata).",
+        "fi": "Akun suorittamien lataus- ja purkausjaksojen määrä yksinkertaisena lukumääränä (ei muunnettu täysiksi vastaaviksi jaksoiksi).",
+        "fr": "Nombre de cycles de charge et de décharge effectués par la batterie, sous forme de simple décompte (non ramené à des cycles complets équivalents).",
+        "hu": "Az akkumulátor által teljesített töltési és kisütési ciklusok száma egyszerű darabszámként (nem teljes egyenértékű ciklusokra átszámítva).",
+        "ga": "Líon na dtimthriall luchtaithe agus díluchtaithe atá curtha i gcrích ag an gceallra, mar chomhaireamh simplí (gan é a normalú go timthriallta coibhéiseacha iomlána).",
+        "it": "Numero di cicli di carica e scarica completati dalla batteria, come semplice conteggio (non normalizzato in cicli completi equivalenti).",
+        "lv": "Baterijas veikto uzlādes un izlādes ciklu skaits kā vienkāršs skaits (nepārrēķināts pilnos ekvivalentos ciklos).",
+        "lt": "Baterijos atliktų įkrovimo ir iškrovimo ciklų skaičius, pateiktas kaip paprastas skaičius (neperskaičiuotas į pilnus ekvivalentinius ciklus).",
+        "mt": "In-numru ta' ċikli ta' ċarġ u skarikar li temmet il-batterija, bħala għadd sempliċi (mhux normalizzat għal ċikli sħaħ ekwivalenti).",
+        "pl": "Liczba cykli ładowania i rozładowania wykonanych przez baterię, jako zwykła liczba (nieprzeliczona na pełne cykle równoważne).",
+        "pt": "Número de ciclos de carga e descarga concluídos pela bateria, como contagem simples (não normalizada para ciclos completos equivalentes).",
+        "ro": "Numărul de cicluri de încărcare și descărcare efectuate de baterie, ca simplă numărătoare (nenormalizat la cicluri complete echivalente).",
+        "sk": "Počet cyklov nabíjania a vybíjania, ktoré batéria absolvovala, ako jednoduchý počet (neprepočítaný na plné ekvivalentné cykly).",
+        "sl": "Število ciklov polnjenja in praznjenja, ki jih je baterija opravila, kot preprosto število (ne preračunano na polne ekvivalentne cikle).",
+        "es": "Número de ciclos de carga y descarga que ha completado la batería, como recuento simple (no normalizado a ciclos completos equivalentes).",
+        "sv": "Antal laddnings- och urladdningscykler som batteriet har genomfört, som ett enkelt antal (inte omräknat till fullständiga ekvivalenta cykler).",
+        "el": "Αριθμός κύκλων φόρτισης και εκφόρτισης που έχει ολοκληρώσει η μπαταρία, ως απλή καταμέτρηση (χωρίς αναγωγή σε πλήρεις ισοδύναμους κύκλους)."
+      },
+      "dataType": "number",
+      "unit": "cycles",
+      "translatable": false,
+      "defaultValue": null,
+      "enumOptions": null,
+      "validation": {
+        "required": false,
+        "min": 0,
+        "max": null,
+        "minLength": null,
+        "maxLength": null,
+        "pattern": null,
+        "requiredBy": {
+          "EV": "conditional",
+          "LMT": "conditional",
+          "industrial_gt_2kwh": "conditional"
+        }
+      },
+      "category": "performance",
+      "categoryLabel": {
+        "en": "Performance & Durability",
+        "bg": "Производителност и дълготрайност",
+        "de": "Leistung & Haltbarkeit",
+        "hr": "Učinkovitost i trajnost",
+        "cs": "Výkonnost a trvanlivost",
+        "da": "Ydeevne og holdbarhed",
+        "nl": "Prestaties en duurzaamheid",
+        "et": "Jõudlus ja vastupidavus",
+        "fi": "Suorituskyky ja kestävyys",
+        "fr": "Performance et durabilité",
+        "hu": "Teljesítmény és tartósság",
+        "ga": "Feidhmíochta agus Teannas",
+        "it": "Prestazioni e Durabilità",
+        "lv": "Veiktspēja un ilgtspēja",
+        "lt": "Veikimas ir trumalunas",
+        "mt": "Prestazzjoni u Durabilità",
+        "pl": "Wydajność i trwałość",
+        "pt": "Desempenho e Durabilidade",
+        "ro": "Performanță și Durabilitate",
+        "sk": "Výkonnosť a trvanlivosť",
+        "sl": "Zmogljivost in trajnost",
+        "es": "Desempeño y Durabilidad",
+        "sv": "Prestanda och hållbarhet",
+        "el": "Επιδόσεις και ανθεκτικότητα"
+      },
+      "sortOrder": 86,
+      "defaultAccessLevel": "restricted",
+      "regulationRef": {
+        "article": "Battery Regulation Annex XIII 4(d)",
+        "annex": "Annex XIII",
+        "instrument": "32023R1542",
+        "provision": "Annex XIII 4(d)",
+        "kind": "legislation",
+        "description": "It covers data resulting from use, including the number of charging and discharging cycles: a plain count, which the Commission's semantic package carries as numberOfDischargingCycles. Owed once the battery is in use. Per-battery data, accessible only to persons with a legitimate interest."
+      },
+      "aiHints": {
+        "alternateNames": [
+          "cycle count",
+          "charge-discharge cycles",
+          "discharge cycles"
         ],
         "expectedFormat": "Integer number of cycles",
         "extractionPriority": 7
@@ -14437,6 +14556,142 @@
       }
     },
     {
+      "key": "stateOfChargeHistogram",
+      "label": {
+        "en": "State of Charge History (Histogram)",
+        "bg": "История на нивото на заряд (хистограма)",
+        "de": "Verlauf des Ladezustands (Histogramm)",
+        "hr": "Povijest stanja napunjenosti (histogram)",
+        "cs": "Historie stavu nabití (histogram)",
+        "da": "Historik for ladetilstand (histogram)",
+        "nl": "Geschiedenis van de laadtoestand (histogram)",
+        "et": "Laetustaseme ajalugu (histogramm)",
+        "fi": "Varaustilan historia (histogrammi)",
+        "fr": "Historique de l'état de charge (histogramme)",
+        "hu": "Töltöttségi állapot előzményei (hisztogram)",
+        "ga": "Stair staid an luchtaithe (histeagram)",
+        "it": "Storico dello stato di carica (istogramma)",
+        "lv": "Uzlādes stāvokļa vēsture (histogramma)",
+        "lt": "Įkrovos būsenos istorija (histograma)",
+        "mt": "Storja tal-istat tal-ċarġ (istogramma)",
+        "pl": "Historia stanu naładowania (histogram)",
+        "pt": "Histórico do estado de carga (histograma)",
+        "ro": "Istoricul stării de încărcare (histogramă)",
+        "sk": "História stavu nabitia (histogram)",
+        "sl": "Zgodovina stanja napolnjenosti (histogram)",
+        "es": "Historial del estado de carga (histograma)",
+        "sv": "Historik för laddningsnivå (histogram)",
+        "el": "Ιστορικό κατάστασης φόρτισης (ιστόγραμμα)"
+      },
+      "description": {
+        "en": "Periodically recorded state of charge: the time the battery has spent in each state-of-charge band, as a histogram (band limits in %, time in hours).",
+        "bg": "Периодично записвано ниво на заряд: времето, прекарано от батерията във всеки диапазон на заряд, като хистограма (граници на диапазона в %, време в часове).",
+        "de": "Regelmäßig aufgezeichneter Ladezustand: die Zeit, die die Batterie in jedem Ladezustandsbereich verbracht hat, als Histogramm (Bereichsgrenzen in %, Zeit in Stunden).",
+        "hr": "Povremeno bilježeno stanje napunjenosti: vrijeme koje je baterija provela u svakom rasponu stanja napunjenosti, kao histogram (granice raspona u %, vrijeme u satima).",
+        "cs": "Pravidelně zaznamenávaný stav nabití: doba, kterou baterie strávila v jednotlivých pásmech stavu nabití, jako histogram (meze pásma v %, doba v hodinách).",
+        "da": "Periodisk registreret ladetilstand: den tid, batteriet har været i hvert ladetilstandsinterval, som histogram (intervalgrænser i %, tid i timer).",
+        "nl": "Periodiek geregistreerde laadtoestand: de tijd die de batterij in elk laadtoestandsbereik heeft doorgebracht, als histogram (bereikgrenzen in %, tijd in uren).",
+        "et": "Perioodiliselt registreeritud laetustase: aeg, mille aku on veetnud igas laetustaseme vahemikus, histogrammina (vahemiku piirid protsentides, aeg tundides).",
+        "fi": "Säännöllisesti tallennettu varaustila: aika, jonka akku on ollut kullakin varaustilan alueella, histogrammina (alueen rajat prosentteina, aika tunteina).",
+        "fr": "État de charge enregistré périodiquement : le temps passé par la batterie dans chaque plage d'état de charge, sous forme d'histogramme (bornes de la plage en %, durée en heures).",
+        "hu": "Időszakosan rögzített töltöttségi állapot: az az idő, amelyet az akkumulátor az egyes töltöttségi tartományokban töltött, hisztogramként (tartományhatárok %-ban, idő órában).",
+        "ga": "Staid an luchtaithe a thaifeadtar go tréimhsiúil: an t-am a chaith an ceallra i ngach banda staide luchtaithe, mar histeagram (teorainneacha an bhanda i %, am in uaireanta).",
+        "it": "Stato di carica registrato periodicamente: il tempo trascorso dalla batteria in ciascuna fascia di stato di carica, come istogramma (limiti della fascia in %, tempo in ore).",
+        "lv": "Periodiski reģistrēts uzlādes stāvoklis: laiks, ko baterija pavadījusi katrā uzlādes stāvokļa diapazonā, histogrammas veidā (diapazona robežas %, laiks stundās).",
+        "lt": "Periodiškai registruojama įkrovos būsena: laikas, kurį baterija praleido kiekviename įkrovos būsenos intervale, pateiktas histograma (intervalo ribos %, laikas valandomis).",
+        "mt": "Stat tal-ċarġ irreġistrat perjodikament: il-ħin li l-batterija qattgħet f'kull medda tal-istat tal-ċarġ, bħala istogramma (il-limiti tal-medda f'%, il-ħin f'sigħat).",
+        "pl": "Okresowo rejestrowany stan naładowania: czas, jaki bateria spędziła w każdym przedziale stanu naładowania, w postaci histogramu (granice przedziału w %, czas w godzinach).",
+        "pt": "Estado de carga registado periodicamente: o tempo que a bateria passou em cada intervalo de estado de carga, sob a forma de histograma (limites do intervalo em %, tempo em horas).",
+        "ro": "Starea de încărcare înregistrată periodic: timpul petrecut de baterie în fiecare interval de stare de încărcare, sub formă de histogramă (limitele intervalului în %, timpul în ore).",
+        "sk": "Pravidelne zaznamenávaný stav nabitia: čas, ktorý batéria strávila v jednotlivých pásmach stavu nabitia, ako histogram (hranice pásma v %, čas v hodinách).",
+        "sl": "Občasno beleženo stanje napolnjenosti: čas, ki ga je baterija preživela v posameznem razponu stanja napolnjenosti, kot histogram (meje razpona v %, čas v urah).",
+        "es": "Estado de carga registrado periódicamente: el tiempo que la batería ha pasado en cada intervalo de estado de carga, como histograma (límites del intervalo en %, tiempo en horas).",
+        "sv": "Periodiskt registrerad laddningsnivå: den tid batteriet har tillbringat i varje laddningsnivåintervall, som histogram (intervallgränser i %, tid i timmar).",
+        "el": "Περιοδικά καταγεγραμμένη κατάσταση φόρτισης: ο χρόνος που πέρασε η μπαταρία σε κάθε ζώνη κατάστασης φόρτισης, ως ιστόγραμμα (όρια ζώνης σε %, χρόνος σε ώρες)."
+      },
+      "dataType": "array",
+      "entryProperties": {
+        "lowerBound": {
+          "type": "number",
+          "required": true,
+          "description": "Lower limit of the band, in %"
+        },
+        "upperBound": {
+          "type": "number",
+          "required": true,
+          "description": "Upper limit of the band, in %"
+        },
+        "binValue": {
+          "type": "number",
+          "required": true,
+          "description": "Time spent in the band, in hours"
+        }
+      },
+      "unit": null,
+      "translatable": false,
+      "defaultValue": null,
+      "enumOptions": null,
+      "validation": {
+        "required": false,
+        "min": null,
+        "max": null,
+        "minLength": null,
+        "maxLength": null,
+        "pattern": null,
+        "requiredBy": {
+          "EV": "conditional",
+          "LMT": "conditional",
+          "industrial_gt_2kwh": "conditional"
+        }
+      },
+      "category": "performance",
+      "categoryLabel": {
+        "en": "Performance & Durability",
+        "bg": "Производителност и дълготрайност",
+        "de": "Leistung & Haltbarkeit",
+        "hr": "Učinkovitost i trajnost",
+        "cs": "Výkonnost a trvanlivost",
+        "da": "Ydeevne og holdbarhed",
+        "nl": "Prestaties en duurzaamheid",
+        "et": "Jõudlus ja vastupidavus",
+        "fi": "Suorituskyky ja kestävyys",
+        "fr": "Performance et durabilité",
+        "hu": "Teljesítmény és tartósság",
+        "ga": "Feidhmíochta agus Teannas",
+        "it": "Prestazioni e Durabilità",
+        "lv": "Veiktspēja un ilgtspēja",
+        "lt": "Veikimas ir trumalunas",
+        "mt": "Prestazzjoni u Durabilità",
+        "pl": "Wydajność i trwałość",
+        "pt": "Desempenho e Durabilidade",
+        "ro": "Performanță și Durabilitate",
+        "sk": "Výkonnosť a trvanlivosť",
+        "sl": "Zmogljivost in trajnost",
+        "es": "Desempeño y Durabilidad",
+        "sv": "Prestanda och hållbarhet",
+        "el": "Επιδόσεις και ανθεκτικότητα"
+      },
+      "sortOrder": 92,
+      "defaultAccessLevel": "restricted",
+      "regulationRef": {
+        "article": "Battery Regulation Annex XIII 4(d)",
+        "annex": "Annex XIII",
+        "instrument": "32023R1542",
+        "provision": "Annex XIII 4(d)",
+        "kind": "legislation",
+        "description": "It covers periodically recorded information on the state of charge. The histogram is the Commission's representation of that point (data-points guidance DP 71; semantic package stateOfChargeHistogram), not a form the Regulation prescribes. Owed once the battery is in use. Per-battery data, accessible only to persons with a legitimate interest."
+      },
+      "aiHints": {
+        "alternateNames": [
+          "SoC histogram",
+          "state of charge distribution",
+          "time at state of charge"
+        ],
+        "expectedFormat": "Array of objects: [{lowerBound: number (%), upperBound: number (%), binValue: number (hours)}]",
+        "extractionPriority": 8
+      }
+    },
+    {
       "key": "temperatureConditionsHistorical",
       "label": {
         "en": "Temperature Conditions Historical",
@@ -14465,32 +14720,49 @@
         "el": "Ιστορικό συνθηκών θερμοκρασίας"
       },
       "description": {
-        "en": "Historical record of temperature conditions the battery has been exposed to",
-        "bg": "Исторически запис на температурните условия, при които е работила батерията",
-        "de": "Historische Aufzeichnung der Temperaturbedingungen, denen die Batterie ausgesetzt war",
-        "hr": "Povijesni zapis temperaturnih uvjeta kojima je baterija bila izložena",
-        "cs": "Historický záznam teplotních podmínek, kterým byla baterie vystavena",
-        "da": "Historisk registrering af temperaturforhold, som batteriet har været udsat for",
-        "nl": "Historisch register van temperatuurvoorwaarden waaraan de batterij blootgesteld is",
-        "et": "Ajalugu temperatuuritingimuste kirje, millele aku on olnud eksponeeritud",
-        "fi": "Historiallinen rekisteri lämpötilaolosuhteista, joille akku on altistunut",
-        "fr": "Enregistrement historique des conditions de température auxquelles la batterie a été exposée",
-        "hu": "Történelmi nyilvántartása azoknak a hőmérsékleti feltételeknek, amelyeknek az akkumulátor kitéve volt",
-        "ga": "Taifead staire ar dhálaigh teochta a bhí nochtaithe an bataire",
-        "it": "Registro storico delle condizioni di temperatura a cui la batteria è stata esposta",
-        "lv": "Vēsturiskais ieraksts par temperatūras apstākļiem, kuriem akumulators ir bijis pakļauts",
-        "lt": "Istorinis temperatūros sąlygų, kuriems akumulator buvo atliktas, įrašas",
-        "mt": "Reġistrazzjoni storiċa ta' kundizzjonijiet ta' temperatura li l-batterija ġiet esposta lilhom",
-        "pl": "Historyczny zapis warunków temperaturowych, na które bateria była narażona",
-        "pt": "Registo histórico das condições de temperatura a que a bateria foi exposta",
-        "ro": "Înregistrare istorică a condițiilor de temperatură la care a fost expusă bateria",
-        "sk": "Historický záznam o teplotných podmienkach, ktorým bola batéria vystavená",
-        "sl": "Zgodovinski zapis temperaturnih pogojev, ki jim je bila baterija izpostavljena",
-        "es": "Registro histórico de condiciones de temperatura a las que ha sido expuesta la batería",
-        "sv": "Historisk register över temperaturförhållanden som batteriet har exponerats för",
-        "el": "Ιστορικό αρχείο συνθηκών θερμοκρασίας στις οποίες έχει εκτεθεί η μπαταρία"
+        "en": "Periodically recorded operating temperature: the time the battery has spent in each temperature band, as a histogram (band limits in °C, time in hours).",
+        "bg": "Периодично записвана работна температура: времето, прекарано от батерията във всеки температурен диапазон, като хистограма (граници на диапазона в °C, време в часове).",
+        "de": "Regelmäßig aufgezeichnete Betriebstemperatur: die Zeit, die die Batterie in jedem Temperaturbereich verbracht hat, als Histogramm (Bereichsgrenzen in °C, Zeit in Stunden).",
+        "hr": "Povremeno bilježena radna temperatura: vrijeme koje je baterija provela u svakom temperaturnom rasponu, kao histogram (granice raspona u °C, vrijeme u satima).",
+        "cs": "Pravidelně zaznamenávaná provozní teplota: doba, kterou baterie strávila v jednotlivých teplotních pásmech, jako histogram (meze pásma v °C, doba v hodinách).",
+        "da": "Periodisk registreret driftstemperatur: den tid, batteriet har været i hvert temperaturinterval, som histogram (intervalgrænser i °C, tid i timer).",
+        "nl": "Periodiek geregistreerde bedrijfstemperatuur: de tijd die de batterij in elk temperatuurbereik heeft doorgebracht, als histogram (bereikgrenzen in °C, tijd in uren).",
+        "et": "Perioodiliselt registreeritud töötemperatuur: aeg, mille aku on veetnud igas temperatuurivahemikus, histogrammina (vahemiku piirid °C, aeg tundides).",
+        "fi": "Säännöllisesti tallennettu käyttölämpötila: aika, jonka akku on ollut kullakin lämpötila-alueella, histogrammina (alueen rajat °C, aika tunteina).",
+        "fr": "Température de fonctionnement enregistrée périodiquement : le temps passé par la batterie dans chaque plage de température, sous forme d'histogramme (bornes de la plage en °C, durée en heures).",
+        "hu": "Időszakosan rögzített üzemi hőmérséklet: az az idő, amelyet az akkumulátor az egyes hőmérsékleti tartományokban töltött, hisztogramként (tartományhatárok °C-ban, idő órában).",
+        "ga": "Teocht oibriúcháin a thaifeadtar go tréimhsiúil: an t-am a chaith an ceallra i ngach banda teochta, mar histeagram (teorainneacha an bhanda i °C, am in uaireanta).",
+        "it": "Temperatura di esercizio registrata periodicamente: il tempo trascorso dalla batteria in ciascuna fascia di temperatura, come istogramma (limiti della fascia in °C, tempo in ore).",
+        "lv": "Periodiski reģistrēta darba temperatūra: laiks, ko baterija pavadījusi katrā temperatūras diapazonā, histogrammas veidā (diapazona robežas °C, laiks stundās).",
+        "lt": "Periodiškai registruojama darbinė temperatūra: laikas, kurį baterija praleido kiekviename temperatūros intervale, pateiktas histograma (intervalo ribos °C, laikas valandomis).",
+        "mt": "Temperatura operattiva rreġistrata perjodikament: il-ħin li l-batterija qattgħet f'kull medda ta' temperatura, bħala istogramma (il-limiti tal-medda f'°C, il-ħin f'sigħat).",
+        "pl": "Okresowo rejestrowana temperatura pracy: czas, jaki bateria spędziła w każdym przedziale temperatury, w postaci histogramu (granice przedziału w °C, czas w godzinach).",
+        "pt": "Temperatura de funcionamento registada periodicamente: o tempo que a bateria passou em cada intervalo de temperatura, sob a forma de histograma (limites do intervalo em °C, tempo em horas).",
+        "ro": "Temperatura de funcționare înregistrată periodic: timpul petrecut de baterie în fiecare interval de temperatură, sub formă de histogramă (limitele intervalului în °C, timpul în ore).",
+        "sk": "Pravidelne zaznamenávaná prevádzková teplota: čas, ktorý batéria strávila v jednotlivých teplotných pásmach, ako histogram (hranice pásma v °C, čas v hodinách).",
+        "sl": "Občasno beležena delovna temperatura: čas, ki ga je baterija preživela v posameznem temperaturnem razponu, kot histogram (meje razpona v °C, čas v urah).",
+        "es": "Temperatura de funcionamiento registrada periódicamente: el tiempo que la batería ha pasado en cada intervalo de temperatura, como histograma (límites del intervalo en °C, tiempo en horas).",
+        "sv": "Periodiskt registrerad drifttemperatur: den tid batteriet har tillbringat i varje temperaturintervall, som histogram (intervallgränser i °C, tid i timmar).",
+        "el": "Περιοδικά καταγεγραμμένη θερμοκρασία λειτουργίας: ο χρόνος που πέρασε η μπαταρία σε κάθε ζώνη θερμοκρασίας, ως ιστόγραμμα (όρια ζώνης σε °C, χρόνος σε ώρες)."
       },
-      "dataType": "object",
+      "dataType": "array",
+      "entryProperties": {
+        "lowerBound": {
+          "type": "number",
+          "required": true,
+          "description": "Lower limit of the band, in °C"
+        },
+        "upperBound": {
+          "type": "number",
+          "required": true,
+          "description": "Upper limit of the band, in °C"
+        },
+        "binValue": {
+          "type": "number",
+          "required": true,
+          "description": "Time spent in the band, in hours"
+        }
+      },
       "unit": null,
       "translatable": false,
       "defaultValue": null,
@@ -14552,7 +14824,7 @@
           "temperature log",
           "temp conditions"
         ],
-        "expectedFormat": "Object with fields: minTemperature, maxTemperature, averageTemperature, exceedanceEvents (array)",
+        "expectedFormat": "Array of objects: [{lowerBound: number (°C), upperBound: number (°C), binValue: number (hours)}]",
         "extractionPriority": 5
       }
     },
@@ -18508,7 +18780,7 @@
       }
     }
   ],
-  "fieldCount": 142,
+  "fieldCount": 144,
   "requiredFieldCount": 41,
   "_note": "The source markdown lists ~93 fields; CRM sub-fields (name/weight%/country) and hazardous-substance sub-fields (name/CAS/concentration/classification/location) are modeled as array items within criticalRawMaterials and hazardousSubstances respectively.",
   "categories": [

@@ -114,17 +114,20 @@ test('the gate fails a model change without a version bump', () => {
   u.fields[0].validation.required = !u.fields[0].validation.required
   const errors = checkModelVersions({ templates: [u], ledger, subset })
   assert.equal(errors.length, 1)
-  assert.match(errors[0], /changed since 7\.0\.0/)
+  assert.match(errors[0], new RegExp(`changed since ${u.modelVersion.replaceAll('.', '\\.')}`))
 })
 
 test('the gate fails a version that is not the latest, and a ledger that does not go up', () => {
+  // Read the live version so the test survives every real battery model bump.
+  const latest = battery().modelVersion
+  const esc = (v) => v.replaceAll('.', '\\.')
   const u = battery()
-  u.modelVersion = '6.0.0'
-  assert.match(checkModelVersions({ templates: [u], ledger, subset }).join('\n'), /latest recorded version is 7\.0\.0/)
+  u.modelVersion = '0.0.1'
+  assert.match(checkModelVersions({ templates: [u], ledger, subset }).join('\n'), new RegExp(`latest recorded version is ${esc(latest)}`))
 
   const bad = clone(ledger)
-  bad.battery = [...bad.battery, { modelVersion: '7.0.0', hash: bad.battery[0].hash }]
-  assert.match(checkModelVersions({ templates: [], ledger: bad, subset }).join('\n'), /7\.0\.0 is not higher than 7\.0\.0/)
+  bad.battery = [...bad.battery, { modelVersion: latest, hash: bad.battery[0].hash }]
+  assert.match(checkModelVersions({ templates: [], ledger: bad, subset }).join('\n'), new RegExp(`${esc(latest)} is not higher than ${esc(latest)}`))
 })
 
 test('the gate fails a key the subset does not classify', () => {
@@ -190,6 +193,8 @@ test('bump:model refuses a patch for an added required field and records a major
     git('commit', '-qm', 'base')
 
     const t = JSON.parse(readFileSync(join(dir, 'templates/battery.json'), 'utf8'))
+    const startVersion = t.modelVersion
+    const startLedger = JSON.parse(readFileSync(join(dir, 'model-versions.json'), 'utf8')).battery.map((e) => e.modelVersion)
     addField(t, 'brandNewRequired', true)
     writeFileSync(join(dir, 'templates/battery.json'), `${JSON.stringify(t, null, 2)}\n`)
 
@@ -201,10 +206,11 @@ test('bump:model refuses a patch for an added required field and records a major
     const major = run('major')
     assert.equal(major.status, 0, major.stdout + major.stderr)
     const after = JSON.parse(readFileSync(join(dir, 'templates/battery.json'), 'utf8'))
-    assert.equal(after.modelVersion, '8.0.0')
+    const expected = bumpSemver(startVersion, 'major')
+    assert.equal(after.modelVersion, expected)
     const led = JSON.parse(readFileSync(join(dir, 'model-versions.json'), 'utf8'))
-    assert.deepEqual(led.battery.map((e) => e.modelVersion), ['7.0.0', '8.0.0'])
-    assert.equal(led.battery[1].hash, modelHash(after, subset))
+    assert.deepEqual(led.battery.map((e) => e.modelVersion), [...startLedger, expected])
+    assert.equal(led.battery.at(-1).hash, modelHash(after, subset))
   } finally {
     rmSync(dir, { recursive: true, force: true })
   }
