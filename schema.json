@@ -643,7 +643,7 @@
                       "document",
                       "customs"
                     ],
-                    "description": "Where the law puts the datum: the digital product passport, a marking on the product, its label or packaging, a safety data sheet, a notification to an authority or body, an accompanying document (declaration of conformity, instructions), or a customs declaration."
+                    "description": "Where the law puts the datum: the digital product passport, the product itself (a marking on it, or data held in it such as a battery management system), its label or packaging, a safety data sheet, a notification to an authority or body, an accompanying document (declaration of conformity, instructions), or a customs declaration."
                   },
                   "condition": {
                     "type": [
