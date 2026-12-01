@@ -3,7 +3,7 @@
 Generated file. Do not edit by hand: it is rebuilt from the alignment the
 TracePass passport checker uses, and a test fails when this copy falls behind.
 
-Every field of the `battery` template (version 7, 142 fields) is
+Every field of the `battery` template (version 7, 144 fields) is
 listed with its counterpart in the CIRPASS-2 EU DPP ontologies, or with "none"
 where CIRPASS-2 has no term for it. A term is named only when it exists in the
 ontology Turtle at the commits below and means the same datum. Field keys, labels and
@@ -25,7 +25,7 @@ artefact of the European Commission or CEN/CENELEC JTC 24. The data model the EU
   object property to a vocabulary or record). A converter builds the node.
 - **none**: no CIRPASS-2 term. The note says why where the gap is deliberate.
 
-**Summary**: 45 exact, 20 structured, 77 with no CIRPASS-2 term.
+**Summary**: 45 exact, 20 structured, 79 with no CIRPASS-2 term.
 
 Prefixes: `bat:` https://w3id.org/eudpp/battery# · `bat-perf:` …/battery-performance# · `bat-label:` …/battery-labeling# · `bat-mat:` …/battery-materials# · `eudpp:` https://w3id.org/eudpp#
 
@@ -134,12 +134,14 @@ Prefixes: `bat:` https://w3id.org/eudpp/battery# · `bat-perf:` …/battery-perf
 | `evolutionOfSelfDischargeRate` | Evolution of Self-Discharge Rate | Annex XIII 4(b) | [`bat-perf:selfDischargeRateEvolution`](https://w3id.org/eudpp/battery-performance#selfDischargeRateEvolution) | exact |  |
 | `selfDischargingRecordedTime` | Self-Discharge Rate — Date Measured | Annex XIII 4(b) | — | none |  |
 | `numberOfFullEquivalentChargingCycles` | Number of Full Equivalent Charging Cycles | Annex XIII 4(d) | [`bat-perf:numberOfFullCycles`](https://w3id.org/eudpp/battery-performance#numberOfFullCycles) | exact |  |
-| `capacityThroughput` | Capacity Throughput | Annex XIII 4(b) with Annex VII Part B(3) | [`bat-perf:capacityThroughput`](https://w3id.org/eudpp/battery-performance#capacityThroughput) | exact |  |
-| `energyThroughput` | Energy Throughput | Annex XIII 4(b) with Annex VII Part B(2) | [`bat-perf:energyThroughput`](https://w3id.org/eudpp/battery-performance#energyThroughput) | exact |  |
+| `numberOfDischargingCycles` | Number of Charging and Discharging Cycles | Annex XIII 4(d) | — | none |  |
+| `capacityThroughput` | Capacity Throughput | Art. 14(1) with Annex VII Part B(3) | [`bat-perf:capacityThroughput`](https://w3id.org/eudpp/battery-performance#capacityThroughput) | exact |  |
+| `energyThroughput` | Energy Throughput | Art. 14(1) with Annex VII Part B(2) | [`bat-perf:energyThroughput`](https://w3id.org/eudpp/battery-performance#energyThroughput) | exact |  |
 | `numberOfChargingEvents` | Number of Charging Events | Annex XIII 4(d) | — | none |  |
-| `dateOfServiceEntry` | Date of Service Entry | Annex XIII 4(b) with Annex VII Part B(1) | — | none |  |
+| `dateOfServiceEntry` | Date of Service Entry | Art. 14(1) with Annex VII Part B(1) | — | none |  |
 | `negativeEvents` | Negative Events | Annex XIII 4(d) | — | none | CIRPASS-2 counts deep-discharge and overcharge events separately (numberOfDeepDischargeEvents, numberOfOverchargeEvents); the template keeps one list of events. |
 | `currentStateOfCharge` | Current State of Charge — SoC | Annex XIII 4(d) | [`bat-perf:stateOfCharge`](https://w3id.org/eudpp/battery-performance#stateOfCharge) | exact |  |
+| `stateOfChargeHistogram` | State of Charge History (Histogram) | Annex XIII 4(d) | — | none |  |
 | `temperatureConditionsHistorical` | Temperature Conditions Historical | Annex XIII 4(d) | — | none |  |
 | `batteryModelIdentifier` | Battery Model Identifier | Annex XIII 1(a) with Annex VI Part A(2) | — | none |  |
 | `economicOperatorIdentifier` | Economic Operator Identifier | Art. 77(4) and Art. 77(10) | [`eudpp:hasUniqueOperatorIdentifier`](https://w3id.org/eudpp#hasUniqueOperatorIdentifier) | structured | Links the operator to its unique operator identifier node. |

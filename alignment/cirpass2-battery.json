@@ -3,7 +3,7 @@
   "template": {
     "category": "battery",
     "version": 7,
-    "fields": 142
+    "fields": 144
   },
   "ontology": {
     "ontologies-battery": {
@@ -24,7 +24,7 @@
   "summary": {
     "exact": 45,
     "structured": 20,
-    "none": 77
+    "none": 79
   },
   "fields": [
     {
@@ -1122,9 +1122,17 @@
       "note": null
     },
     {
+      "key": "numberOfDischargingCycles",
+      "label": "Number of Charging and Discharging Cycles",
+      "provision": "Annex XIII 4(d)",
+      "term": null,
+      "match": null,
+      "note": null
+    },
+    {
       "key": "capacityThroughput",
       "label": "Capacity Throughput",
-      "provision": "Annex XIII 4(b) with Annex VII Part B(3)",
+      "provision": "Art. 14(1) with Annex VII Part B(3)",
       "term": {
         "uri": "https://w3id.org/eudpp/battery-performance#capacityThroughput",
         "curie": "bat-perf:capacityThroughput",
@@ -1137,7 +1145,7 @@
     {
       "key": "energyThroughput",
       "label": "Energy Throughput",
-      "provision": "Annex XIII 4(b) with Annex VII Part B(2)",
+      "provision": "Art. 14(1) with Annex VII Part B(2)",
       "term": {
         "uri": "https://w3id.org/eudpp/battery-performance#energyThroughput",
         "curie": "bat-perf:energyThroughput",
@@ -1158,7 +1166,7 @@
     {
       "key": "dateOfServiceEntry",
       "label": "Date of Service Entry",
-      "provision": "Annex XIII 4(b) with Annex VII Part B(1)",
+      "provision": "Art. 14(1) with Annex VII Part B(1)",
       "term": null,
       "match": null,
       "note": null
@@ -1182,6 +1190,14 @@
         "kind": "datatypeProperty"
       },
       "match": "exact",
+      "note": null
+    },
+    {
+      "key": "stateOfChargeHistogram",
+      "label": "State of Charge History (Histogram)",
+      "provision": "Annex XIII 4(d)",
+      "term": null,
+      "match": null,
       "note": null
     },
     {
