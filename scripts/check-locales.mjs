@@ -6,7 +6,8 @@
  * help text alone validates. That is how most field descriptions once came to lack
  * Bulgarian and German. This gate requires every label, category label,
  * description, placeholder and enum-option label to carry all 24 official EU
- * languages, none of them empty.
+ * languages, none of them empty, and none written in letters of a script its
+ * language does not use.
  *
  *   node scripts/check-locales.mjs      # npm run check:locales
  */
@@ -22,11 +23,32 @@ const ALL = schema.$defs.localizedString.propertyNames.enum;
 const problems = [];
 let strings = 0;
 
+// Letters of a script the locale does not use. Bulgarian is Cyrillic, Greek is
+// Greek, every other EU language Latin; Latin acronyms (CLP, SVHC, QR) are fine
+// everywhere. A Cyrillic letter inside a German or Croatian word is how a
+// machine-translation slip looks ("Критische Rohstoffe", "u круговanju").
+const CYRILLIC = /[Ѐ-ӿ]/u;
+const GREEK = /[Ͱ-Ͽἀ-῿]/gu;
+// Unit and maths symbols that are Greek letters but belong in any language.
+const SYMBOLS = new Set(["Ω", "Σ", "μ", "Δ"]);
+
+function foreignScript(lang, text) {
+  if (lang !== "bg" && CYRILLIC.test(text)) return "Cyrillic";
+  if (lang !== "el" && (text.match(GREEK) ?? []).some((c) => !SYMBOLS.has(c))) return "Greek";
+  return null;
+}
+
 function inspect(where, value) {
   if (value == null) return;
   strings++;
-  for (const [lang, text] of Object.entries(value))
-    if (typeof text !== "string" || !text.trim()) problems.push(`${where}: empty "${lang}" string`);
+  for (const [lang, text] of Object.entries(value)) {
+    if (typeof text !== "string" || !text.trim()) {
+      problems.push(`${where}: empty "${lang}" string`);
+      continue;
+    }
+    const script = foreignScript(lang, text);
+    if (script) problems.push(`${where}: "${lang}" string contains ${script} letters: ${text}`);
+  }
   const missing = ALL.filter((l) => !(l in value));
   if (missing.length) problems.push(`${where}: missing ${missing.join(", ")}`);
 }
