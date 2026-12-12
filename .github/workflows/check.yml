@@ -4,7 +4,8 @@
 # fail on the commit that introduces it.
 #
 # `npm run check` = schema validation, index freshness, standards references,
-# locale completeness (scripts/check-locales.mjs) and the citation audit
+# locale completeness (scripts/check-locales.mjs), the category-subject check
+# (scripts/check-category-subject.mjs) and the citation audit
 # (audit/audit.mjs; what each check means is in audit/README.md).
 
 name: Check
