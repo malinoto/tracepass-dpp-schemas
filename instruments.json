@@ -906,10 +906,11 @@
       "article": "Art. 4",
       "kind": "product-group",
       "productGroup": "Apparel textiles",
-      "stage": "planned",
+      "note": "Call for evidence for an impact assessment, Ares(2026)11769734, published on Have Your Say on 15 Dec 2026 with a 12-week public consultation, feedback open until 9 Mar 2027. Its indicative timing for the delegated regulation is Q1 2028; the portal's earlier plan was Q1 2027. No draft act is published. Information requirements under study: robustness, repair, recyclability, recycled content, organic content, carbon footprint and substances of very high concern, a possible minimum recycled content, and consumer information through the DPP and an ESPR label.",
+      "stage": "consultation",
       "hysId": 16116,
       "planned": {
-        "date": "2027-Q1",
+        "date": "2028-Q1",
         "precision": "quarter",
         "event": "adoption"
       },
@@ -917,7 +918,7 @@
         "kind": "hys",
         "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116"
       },
-      "lastChecked": "2026-10-09"
+      "lastChecked": "2026-12-16"
     },
     "espr-da-aluminium": {
       "framework": "32024R1781",
