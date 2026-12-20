@@ -11,7 +11,7 @@ provisions are those of [`templates/battery.json`](../templates/battery.json).
 
 **What CIRPASS-2 is.** An EU-funded coordination action preparing the DPP
 ecosystem. Its ontologies are a research draft and say they are not an official
-artefact of the European Commission or CEN/CENELEC JTC 24. The data model the EU DPP Registry validates against is the Commission's own semantic package (core and batteries 1.0.0), which is a separate artefact.
+artefact of the European Commission or CEN/CENELEC JTC 24. The data model the EU DPP Registry validates against is the Commission's own semantic package (core and batteries 2.0.0), which is a separate artefact.
 
 **Ontology source**
 
