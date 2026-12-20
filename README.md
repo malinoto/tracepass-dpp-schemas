@@ -395,6 +395,9 @@ runs it on every push:
 
 - **Locales** (`scripts/check-locales.mjs`): every label, description and option label
   carries all 24 official EU languages, none empty.
+- **Category subject** (`scripts/check-category-subject.mjs`): no field's English label or
+  description names another category's product as its subject ("the battery" in the
+  construction template), unless the field's key names that product too.
 - **Citations** (`audit/`): whether each field's citation supports the obligation it
   claims. It catches a field required under an act that mandates nothing, an article
   missing from the act it cites, duplicate fields, and one key with two units. See
