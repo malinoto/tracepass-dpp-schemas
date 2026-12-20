@@ -1419,7 +1419,7 @@
           "celex": "02023R1542-20260813",
           "by": "TracePass"
         },
-        "description": "Annex VI Part A(3) (through Annex XIII 1(a)) requires the place of manufacture, 'geographical location of a battery manufacturing plant'. The required manufacturingPlace field carries that obligation. This optional field records one part of the place in the structure the EU DPP Registry's battery data model (semantic package 1.0.0) requires: a city or a region, plus the country as an ISO 3166-1 alpha-3 code. Where it is blank, the matching part of the manufacturingPlace object is used."
+        "description": "Annex VI Part A(3) (through Annex XIII 1(a)) requires the place of manufacture, 'geographical location of a battery manufacturing plant'. The required manufacturingPlace field carries that obligation. This optional field records one part of the place in the structure the EU DPP Registry's battery data model (the Commission's semantic package) requires: a city or a region, plus the country as an ISO 3166-1 alpha-2 code. Where it is blank, the matching part of the manufacturingPlace object is used."
       },
       "aiHints": {
         "alternateNames": [
@@ -1538,7 +1538,7 @@
           "celex": "02023R1542-20260813",
           "by": "TracePass"
         },
-        "description": "Annex VI Part A(3) (through Annex XIII 1(a)) requires the place of manufacture, 'geographical location of a battery manufacturing plant'. The required manufacturingPlace field carries that obligation. This optional field records one part of the place in the structure the EU DPP Registry's battery data model (semantic package 1.0.0) requires: a city or a region, plus the country as an ISO 3166-1 alpha-3 code. Where it is blank, the matching part of the manufacturingPlace object is used."
+        "description": "Annex VI Part A(3) (through Annex XIII 1(a)) requires the place of manufacture, 'geographical location of a battery manufacturing plant'. The required manufacturingPlace field carries that obligation. This optional field records one part of the place in the structure the EU DPP Registry's battery data model (the Commission's semantic package) requires: a city or a region, plus the country as an ISO 3166-1 alpha-2 code. Where it is blank, the matching part of the manufacturingPlace object is used."
       },
       "aiHints": {
         "alternateNames": [
@@ -1657,7 +1657,7 @@
           "celex": "02023R1542-20260813",
           "by": "TracePass"
         },
-        "description": "Annex VI Part A(3) (through Annex XIII 1(a)) requires the place of manufacture, 'geographical location of a battery manufacturing plant'. The required manufacturingPlace field carries that obligation. This optional field records one part of the place in the structure the EU DPP Registry's battery data model (semantic package 1.0.0) requires: a city or a region, plus the country as an ISO 3166-1 alpha-3 code. Where it is blank, the matching part of the manufacturingPlace object is used."
+        "description": "Annex VI Part A(3) (through Annex XIII 1(a)) requires the place of manufacture, 'geographical location of a battery manufacturing plant'. The required manufacturingPlace field carries that obligation. This optional field records one part of the place in the structure the EU DPP Registry's battery data model (the Commission's semantic package) requires: a city or a region, plus the country as an ISO 3166-1 alpha-2 code. Where it is blank, the matching part of the manufacturingPlace object is used."
       },
       "aiHints": {
         "alternateNames": [
@@ -7482,7 +7482,7 @@
           "celex": "02023R1542-20260813",
           "by": "TracePass"
         },
-        "description": "Annex XIII 2(d) requires 'safety measures' in the legitimate-interest tier. The required safetyInformationEndOfLife text field carries that obligation. The EU DPP Registry's battery data model (semantic package 1.0.0) expects safety measures as a linked document with a file type (res1 safetyMeasures), so this optional field holds that document link. Where it is blank, a link in safetyInformationEndOfLife is used."
+        "description": "Annex XIII 2(d) requires 'safety measures' in the legitimate-interest tier. The required safetyInformationEndOfLife text field carries that obligation. The EU DPP Registry's battery data model (the Commission's semantic package) expects safety measures as a linked document with a file type (res1 safetyMeasures), so this optional field holds that document link. Where it is blank, a link in safetyInformationEndOfLife is used."
       },
       "aiHints": {
         "alternateNames": [
@@ -11491,7 +11491,7 @@
           "celex": "02023R1542-20260813",
           "by": "TracePass"
         },
-        "description": "Annex XIII 1(l) requires the temperature range the battery can withstand when not in use together with its reference test. temperatureRangeIdleMin and temperatureRangeIdleMax carry the range; this field carries the reference test. The EU DPP Registry's battery data model (semantic package 1.0.0) requires it as notInUseTemperatureRange.notInUseTemperatureRangeTest."
+        "description": "Annex XIII 1(l) requires the temperature range the battery can withstand when not in use together with its reference test. temperatureRangeIdleMin and temperatureRangeIdleMax carry the range; this field carries the reference test. The EU DPP Registry's battery data model (the Commission's semantic package) requires it as notInUseTemperatureRange.notInUseTemperatureRangeTest."
       },
       "aiHints": {
         "alternateNames": [
@@ -13543,7 +13543,7 @@
           "celex": "02023R1542-20260813",
           "by": "TracePass"
         },
-        "description": "Annex XIII 4(b) per-battery state-of-health data includes the evolution of the self-discharge rate (evolutionOfSelfDischargeRate). The EU DPP Registry's battery data model (semantic package 1.0.0) requires the time the rate was recorded whenever the rate is given (res3 selfDischargingRateSet.recordedTime); this optional field holds that date. Relevant to LMT batteries and stationary storage (industrial >2 kWh), not to EV batteries."
+        "description": "Annex XIII 4(b) per-battery state-of-health data includes the evolution of the self-discharge rate (evolutionOfSelfDischargeRate). The EU DPP Registry's battery data model (the Commission's semantic package) requires the time the rate was recorded whenever the rate is given (res3 selfDischargingRate.recordedTime); this optional field holds that date. Relevant to LMT batteries and stationary storage (industrial >2 kWh), not to EV batteries."
       },
       "aiHints": {
         "alternateNames": [
@@ -13781,7 +13781,7 @@
         "instrument": "32023R1542",
         "provision": "Annex XIII 4(d)",
         "kind": "legislation",
-        "description": "It covers data resulting from use, including the number of charging and discharging cycles: a plain count, which the Commission's semantic package carries as numberOfDischargingCycles. Owed once the battery is in use. Per-battery data, accessible only to persons with a legitimate interest."
+        "description": "It covers data resulting from use, including the number of charging and discharging cycles: a plain count, which the Commission's semantic package carries as numberOfChargingAndDischargingCycles. Owed once the battery is in use. Per-battery data, accessible only to persons with a legitimate interest."
       },
       "aiHints": {
         "alternateNames": [
