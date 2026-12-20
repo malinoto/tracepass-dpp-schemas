@@ -8,6 +8,10 @@
     {
       "modelVersion": "8.0.0",
       "hash": "sha256:393b7fd9ca343ada06f1c9b9d828850357a7ee064a659afb086d51f0bcc4a0dc"
+    },
+    {
+      "modelVersion": "8.1.0",
+      "hash": "sha256:c399c0bcb0932444fee172a4a4c7c8a0a68676d6984308a4b418a3ec492f66ff"
     }
   ],
   "construction": [
