@@ -12,6 +12,10 @@
     {
       "modelVersion": "8.1.0",
       "hash": "sha256:c399c0bcb0932444fee172a4a4c7c8a0a68676d6984308a4b418a3ec492f66ff"
+    },
+    {
+      "modelVersion": "8.1.1",
+      "hash": "sha256:105ed44131d007941ced5b10916369ca781072d897ae8174cbaf6226db2c73b5"
     }
   ],
   "construction": [

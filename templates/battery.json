@@ -27,7 +27,7 @@
     "el": "Μπαταρία"
   },
   "version": 7,
-  "modelVersion": "8.1.0",
+  "modelVersion": "8.1.1",
   "isLatest": true,
   "regulation": {
     "name": "EU Battery Regulation",
@@ -4484,7 +4484,7 @@
         "maxLength": 2048,
         "pattern": "^https?://.*$",
         "anticipated": true,
-        "anticipatedNote": "DG GROW guidance v4 (19 Nov 2026), DP 19: not to be filled/displayed as of 18 February 2027; required from 18 August 2028 as envisaged by Art. 52(3). The due-diligence obligations apply from 18 August 2027 (Art. 48(1), postponed by Regulation (EU) 2025/1561), and the Art. 52(3) report is annual.",
+        "anticipatedNote": "DG GROW guidance v4 (19 Nov 2026) and v5 (18 Dec 2026), DP 19: not to be filled/displayed as of 18 February 2027; required from 18 August 2028 as envisaged by Art. 52(3). The due-diligence obligations apply from 18 August 2027 (Art. 48(1), postponed by Regulation (EU) 2025/1561), and the Art. 52(3) report is annual.",
         "anticipatedUnder": "32023R1542"
       },
       "category": "supply_chain",
@@ -4522,7 +4522,7 @@
         "instrument": "32023R1542",
         "provision": "Annex XIII 1(d)",
         "kind": "legislation",
-        "description": "Annex XIII 1(d) makes the Art. 52(3) due diligence report passport content, so this is genuine passport data — but the due diligence obligations apply from 18 Aug 2027 (Art. 48(1) as amended by Reg. (EU) 2025/1561), and the Commission's data-points guidance v4 (DP 19) says it is not to be filled or displayed as of 18 February 2027 and is required from 18 August 2028, a year after the duty starts, since the Art. 52(3) report is annual."
+        "description": "Annex XIII 1(d) makes the Art. 52(3) due diligence report passport content, so this is genuine passport data — but the due diligence obligations apply from 18 Aug 2027 (Art. 48(1) as amended by Reg. (EU) 2025/1561), and the Commission's data-points guidance v4 and v5 (DP 19) say it is not to be filled or displayed as of 18 February 2027 and is required from 18 August 2028, a year after the duty starts, since the Art. 52(3) report is annual."
       },
       "aiHints": {
         "alternateNames": [
@@ -12678,12 +12678,17 @@
       "sortOrder": 79,
       "defaultAccessLevel": "restricted",
       "regulationRef": {
-        "article": "Battery Regulation Art. 14",
-        "annex": null,
+        "article": "Battery Regulation Annex XIII 4(b)",
+        "annex": "Annex XIII",
         "instrument": "32023R1542",
-        "provision": "Art. 77",
+        "provision": "Annex XIII 4(b)",
         "kind": "legislation",
-        "description": "Remaining energy is part of the Art. 14 state-of-health parameter set that Annex XIII 4(b) makes available to persons with a legitimate interest only. It is per-battery data, never public passport content. Not an Annex VII Part A item."
+        "description": "Annex XIII point 4 is per-battery data accessible ONLY to persons with a legitimate interest, never to the public; 4(b) is information on the state of health of the battery pursuant to Art. 14. Annex VII does not name remaining energy, so placing it under 4(b) is the template's reading: it is per-battery state-of-health data beside the Annex VII parameters. Optional.",
+        "verifiedAgainstPrimaryText": {
+          "on": "2026-12-22",
+          "celex": "02023R1542-20260813",
+          "by": "TracePass"
+        }
       },
       "aiHints": {
         "alternateNames": [
