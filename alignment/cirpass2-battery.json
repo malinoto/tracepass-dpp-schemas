@@ -1017,7 +1017,7 @@
     {
       "key": "remainingEnergy",
       "label": "Remaining Energy",
-      "provision": "Art. 77",
+      "provision": "Annex XIII 4(b)",
       "term": {
         "uri": "https://w3id.org/eudpp/battery-performance#remainingUsableBatteryEnergy",
         "curie": "bat-perf:remainingUsableBatteryEnergy",

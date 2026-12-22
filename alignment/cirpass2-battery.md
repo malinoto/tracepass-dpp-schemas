@@ -125,7 +125,7 @@ Prefixes: `bat:` https://w3id.org/eudpp/battery# · `bat-perf:` …/battery-perf
 | `stateOfCertifiedEnergy` | State of Certified Energy — SOCE | Annex XIII 4(b) | [`bat-perf:stateOfCertifiedEnergy`](https://w3id.org/eudpp/battery-performance#stateOfCertifiedEnergy) | exact |  |
 | `remainingCapacity` | Remaining Capacity | Annex XIII 4(b) | [`bat-perf:remainingCapacity`](https://w3id.org/eudpp/battery-performance#remainingCapacity) | exact |  |
 | `remainingPowerCapability` | Remaining Power Capability | Annex XIII 4(b) | [`bat-perf:remainingPowerCapability`](https://w3id.org/eudpp/battery-performance#remainingPowerCapability) | exact |  |
-| `remainingEnergy` | Remaining Energy | Art. 77 | [`bat-perf:remainingUsableBatteryEnergy`](https://w3id.org/eudpp/battery-performance#remainingUsableBatteryEnergy) | exact |  |
+| `remainingEnergy` | Remaining Energy | Annex XIII 4(b) | [`bat-perf:remainingUsableBatteryEnergy`](https://w3id.org/eudpp/battery-performance#remainingUsableBatteryEnergy) | exact |  |
 | `currentInternalResistancePack` | Ohmic Resistance — Pack (State of Health) | Annex XIII 4(b) | — | none | No term for the current ohmic resistance; internalResistanceIncrease is the change, not the value. |
 | `internalResistanceIncrease` | Internal Resistance Increase | Annex XIII 4(a) | [`bat-perf:internalResistanceIncrease`](https://w3id.org/eudpp/battery-performance#internalResistanceIncrease) | exact |  |
 | `capacityFade` | Capacity Fade | Annex XIII 4(a) | [`bat-perf:capacityFade`](https://w3id.org/eudpp/battery-performance#capacityFade) | exact |  |
