@@ -961,18 +961,19 @@
       "article": "Art. 4",
       "kind": "product-group",
       "productGroup": "Furniture",
-      "stage": "not-scheduled",
+      "note": "Have Your Say initiative 20136, \"Ecodesign requirements for sustainable and circular furniture\", published 16 Dec 2026: adoption of the delegated regulation planned in Q4 2028. No call for evidence or draft act is published yet.",
+      "stage": "planned",
+      "hysId": 20136,
       "planned": {
-        "date": "2028",
-        "precision": "year",
+        "date": "2028-Q4",
+        "precision": "quarter",
         "event": "adoption"
       },
       "source": {
-        "kind": "working_plan",
-        "document": "COM(2025) 187",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025DC0187"
+        "kind": "hys",
+        "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20136"
       },
-      "lastChecked": "2026-10-09"
+      "lastChecked": "2026-12-22"
     },
     "espr-da-mattresses": {
       "framework": "32024R1781",
